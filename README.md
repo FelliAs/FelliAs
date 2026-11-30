@@ -16,7 +16,7 @@
   <tr>
     <td colspan="2" align="center" style="border: none; padding-top: 15px;">
       <div style="width: 60%; margin: 0 auto;">
-        [![GitHub Streak](https://streak-stats.demolab.com?user=FelliAs&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
+        <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=FelliAs&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat" alt="GitHub Streak" /></a>
       </div>
     </td>
   </tr>
