@@ -1,4 +1,6 @@
-## Hi there 👋
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+FelliAs!" />
+</h1>
 
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
   <!-- Baris 1: Dua kotak di atas berdampingan -->
@@ -14,7 +16,7 @@
   <tr>
     <td colspan="2" align="center" style="border: none; padding-top: 15px;">
       <div style="width: 60%; margin: 0 auto;">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=FelliAs&theme=radical" alt="FelliAs's GitHub Streak" width="50%"/>
+        [![GitHub Streak](https://streak-stats.demolab.com?user=FelliAs&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
       </div>
     </td>
   </tr>
